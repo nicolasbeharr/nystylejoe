@@ -1,0 +1,28 @@
+{
+ "history": [
+  {
+   "at": "2026-12-02T15:39:03.922Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "block",
+   "reason": "index.html is a tasteskill page with no build armed: told how to arm it",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-02T15:39:08.963Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  },
+  {
+   "at": "2026-12-02T15:40:22.059Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ]
+}
