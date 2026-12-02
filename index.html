@@ -81,7 +81,7 @@ a { color: inherit; }
 .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 13px; letter-spacing: .24em; text-transform: uppercase; font-weight: 600; color: var(--cream-2); }
 .eyebrow::before { content: ""; width: 36px; height: 2px; background: var(--red-hi); }
 h1, .h2, .display { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .005em; margin: 0; }
-h1 { font-size: clamp(56px, 10.5vw, 168px); line-height: .95; margin: 22px 0 26px; max-width: 12ch; }
+h1 { font-size: clamp(56px, 10.5vw, 168px); line-height: .95; margin: 0 0 26px; max-width: 12ch; }
 h1 em { font-style: normal; color: var(--red-hi); }
 .hero__lead { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; max-width: 46ch; color: var(--cream-2); margin: 0 0 32px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -285,7 +285,6 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 120px; color: var(--
   <section class="hero" id="top" aria-labelledby="hero-h">
     <img class="hero__img" src="img/hero.jpg" srcset="img/hero-m.jpg 1000w, img/hero.jpg 2200w" sizes="100vw" alt="Barbería con paredes de ladrillo, tres sillas de cuero negro y lámparas colgantes" fetchpriority="high">
     <div class="wrap hero__content">
-      <span class="eyebrow rv" style="--d:0" data-en="Arecibo, Puerto Rico">Arecibo, Puerto Rico</span>
       <h1 id="hero-h" class="rv" style="--d:1" data-en="New York's <em>edge</em>, in Arecibo">El filo de <em>Nueva York</em>, en Arecibo</h1>
       <p class="hero__lead rv" style="--d:2" data-en="Fades, tapers, beards and razor shaves with five barbers and short waits. Kids welcome.">Fades, tapers, barba y navaja con cinco barberos y poca espera. Los nenes también salen frescos.</p>
       <div class="hero__actions rv" style="--d:3">
@@ -309,7 +308,7 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 120px; color: var(--
   <section class="sec" id="servicios" aria-labelledby="svc-h">
     <div class="wrap">
       <div class="sec-head">
-        <div><span class="eyebrow kicker rv" data-en="Services">Servicios</span><h2 class="h2 rv" id="svc-h" data-en="Clean cuts, <em>fair</em> prices">Cortes limpios, precio <em>justo</em></h2></div>
+        <div><h2 class="h2 rv" id="svc-h" data-en="Clean cuts, <em>fair</em> prices">Cortes limpios, precio <em>justo</em></h2></div>
         <p class="rv" data-en="Every cut finished with a razor line up. Pay at the shop.">Cada corte termina con su line up a navaja. Se paga en el local.</p>
       </div>
       <div class="svc">
@@ -356,7 +355,7 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 120px; color: var(--
   <section class="sec" id="trabajo" aria-labelledby="work-h">
     <div class="wrap">
       <div class="sec-head">
-        <div><span class="eyebrow kicker rv" data-en="Our work">El trabajo</span><h2 class="h2 rv" id="work-h" data-en="Made in the <em>chair</em>">Hecho en la <em>silla</em></h2></div>
+        <div><h2 class="h2 rv" id="work-h" data-en="Made in the <em>chair</em>">Hecho en la <em>silla</em></h2></div>
         <p class="rv" data-en="Fades, beards and details. This space shows the shop's own cuts.">Fades, barbas y detalles. Aquí van las fotos de los cortes de la barbería.</p>
       </div>
       <div class="gallery">
@@ -394,7 +393,7 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 120px; color: var(--
   <section class="sec" id="visita" aria-labelledby="visit-h">
     <div class="wrap">
       <div class="sec-head">
-        <div><span class="eyebrow kicker rv" data-en="Visit us">Visítanos</span><h2 class="h2 rv" id="visit-h" data-en="Your chair is <em>waiting</em>">Tu silla te <em>espera</em></h2></div>
+        <div><h2 class="h2 rv" id="visit-h" data-en="Your chair is <em>waiting</em>">Tu silla te <em>espera</em></h2></div>
       </div>
       <div class="visit rv">
         <div class="visit__info">
